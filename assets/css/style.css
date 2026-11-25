@@ -4286,6 +4286,11 @@ html.has-rocket-scroll .scroll-to-top-btn {
 	box-shadow: 0 0 8px #00d8ff;
 }
 
+.proj-status.dev .proj-dot {
+	background: #f5b14a;
+	box-shadow: 0 0 8px #f5b14a;
+}
+
 @keyframes livePulse {
 	50% {
 		opacity: 0.35;
